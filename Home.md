@@ -36,8 +36,8 @@
 
 
 ##  Lien
-inventeur découvre trouvaille 
-trouvaille contient monnaie
-émetteur produit monnaie
-bibliographie mentionne monnaie
-inventeur produit bibliographie?
+* inventeur découvre trouvaille 
+* trouvaille contient monnaie
+* émetteur produit monnaie
+* bibliographie mentionne monnaie
+* inventeur produit bibliographie?
