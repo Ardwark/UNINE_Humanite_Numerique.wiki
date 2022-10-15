@@ -1,26 +1,43 @@
-Welcome to the UNINE_Humanite_Numerique wiki!
+# Trouvaille
+* nature de la trouvaille
+* lieu
+* contexte
+* année 
 
-Trouvaille
-- n° trouvaille CSI
-- nature
-- lieu de découverte
-- type de découverte
-- année de découverte
-- inventeur
-- bibliographie
-- lieu de conservation
+# Inventeur 
+* occupation
+* lieu d'habitation
+* date de vie et de mort
 
-monnaie
-- période 
-- émetteur
-- avers (inscription)
-- avers (décors)
-- revers (inscription)
-- revers (décors)
-- matière
-- poids
-- diamètre
-- forme
-- défaut de production
-- détérioration
-- n° inventaire
+# monnaie
+* avers (inscription)
+* avers (décors)
+* revers (inscription)
+* revers (décors)
+* matière
+* poids
+* dimensions
+* forme
+* défaut de production
+* détérioration
+* lieu de conservation
+* n° inventaire
+
+# bibliographie
+* référence 
+
+# émetteur
+* lieu
+* période de d'émission
+* date de fondation et d'abandon
+
+
+***
+
+
+Lien
+inventeur découvre trouvaille 
+trouvaille contient monnaie
+émetteur produit monnaie
+bibliographie mentionne monnaie
+inventeur produit bibliographie?
