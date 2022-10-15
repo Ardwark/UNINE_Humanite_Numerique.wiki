@@ -1,15 +1,15 @@
-# Trouvaille
+##  Trouvaille
 * nature de la trouvaille
 * lieu
 * contexte
 * année 
 
-# Inventeur 
+##  Inventeur 
 * occupation
 * lieu d'habitation
 * date de vie et de mort
 
-# monnaie
+##  monnaie
 * avers (inscription)
 * avers (décors)
 * revers (inscription)
@@ -23,10 +23,10 @@
 * lieu de conservation
 * n° inventaire
 
-# bibliographie
+##  bibliographie
 * référence 
 
-# émetteur
+##  émetteur
 * lieu
 * période de d'émission
 * date de fondation et d'abandon
@@ -35,7 +35,7 @@
 ***
 
 
-# Lien
+##  Lien
 inventeur découvre trouvaille 
 trouvaille contient monnaie
 émetteur produit monnaie
