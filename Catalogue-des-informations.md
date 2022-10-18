@@ -1,3 +1,4 @@
+# Objets et leurs propriétés
 ##  Trouvaille
 * nature de la trouvaille
 * lieu
@@ -35,7 +36,7 @@
 ***
 
 
-##  Lien
+#  Lien
 * inventeur découvre trouvaille 
 * trouvaille contient monnaie
 * émetteur produit monnaie
