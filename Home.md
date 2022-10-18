@@ -7,5 +7,5 @@ Les monnaies sont collectées depuis des siècles, bien avant la professionnalis
 
 # phase exploratoire
 [catalogue des informations](https://github.com/Ardwark/UNINE_Humanite_Numerique/wiki/Catalogue-des-informations)
-
+[données à disposition](https://github.com/Ardwark/UNINE_Humanite_Numerique/wiki/sources)
 
