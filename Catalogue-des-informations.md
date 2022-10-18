@@ -42,3 +42,7 @@
 * émetteur produit monnaie
 * bibliographie mentionne monnaie
 * inventeur produit bibliographie?
+
+***
+
+commentaire : possibilité de reprendre le catalogue de [l'ITMS](https://www.trouvailles-monetaires.ch/prestations/banques/monnaies.php?scope=index) ?
