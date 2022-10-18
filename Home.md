@@ -1,0 +1,11 @@
+# répertoire des monnaies d'avant notre ère sur le territoire du canton de Neuchâtel 
+Ce travail a pour but de créer une base de donnée des découvertes monétaires du canton de Neuchâtel, d'abord centré sur les monnaies datant d'avant notre ère, permettant une étude sur deux axes : la diversité des contacts économiques représentés par les émetteurs de chaque monnaie d'une part et une approche plus historiographique, s'intéressant aux trouvailles monétaires et au profil des inventeurs afin de mettre en avant par cet exemple le type de personne qui construit l'archéologie au fil du temps. 
+
+En effet, la monnaie est un marqueur identitaire fort, mais est destinée à être mobilisée, être échangée et donc à voyager. Le passage de main en main, la reconnaissance de sa valeur ou non selon les régions, sont des marqueurs forts des réseaux d'échanges de toute période. se limiter avant notre ère permet de s'intéresser aux nombreux phénomènes qui secouent le monde celte : des premières introduction de monnaie grecque ou macédonienne dont la valeur symbolique dépasse de loin son pouvoir économique aux premières frappes de monnaie celtique jusqu'au début de la romanisation, ces nombreux développements seront facilement mis en valeur par une étude des monnaies. 
+
+Les monnaies sont collectées depuis des siècles, bien avant la professionnalisation de l'archéologie, généralement par des érudits. aujourd'hui, les découvertes monétaires se font encore sur des sites archéologiques, mais également par bon nombre de particuliers. Lorsque ces informations son connues, elles permettront de mettre en avant ce que je suppose être une grande diversité de profil.
+
+# phase exploratoire
+[catalogue des informations](https://github.com/Ardwark/UNINE_Humanite_Numerique/wiki/Catalogue-des-informations)
+
+
