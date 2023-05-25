@@ -9,3 +9,8 @@ Les monnaies sont collectées depuis des siècles, bien avant la professionnalis
 * [catalogue des informations](https://github.com/Ardwark/UNINE_Humanite_Numerique/wiki/Catalogue-des-informations)
 * [données à disposition](https://github.com/Ardwark/UNINE_Humanite_Numerique/wiki/sources)
 
+# conception et mise en oeuvre
+* [modèle conceptuel](https://github.com/Ardwark/UNINE_Humanite_Numerique/wiki/2.-mod%C3%A8le-conceptuel)
+* [Modèle logique de la base de donnée](https://github.com/Ardwark/UNINE_Humanite_Numerique/wiki/2.-mod%C3%A8le-conceptuel)
+* [exemples de résultats par requête SQL](https://github.com/Ardwark/UNINE_Humanite_Numerique/wiki/2.-mod%C3%A8le-conceptuel)
+
