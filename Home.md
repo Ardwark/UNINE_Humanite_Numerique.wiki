@@ -6,7 +6,7 @@ En effet, la monnaie est un marqueur identitaire fort, mais est destinée à êt
 Les monnaies sont collectées depuis des siècles, bien avant la professionnalisation de l'archéologie, généralement par des érudits. aujourd'hui, les découvertes monétaires se font encore sur des sites archéologiques, mais également par bon nombre de particuliers. Lorsque ces informations son connues, elles permettront de mettre en avant ce que je suppose être une grande diversité de profil.
 
 # phase exploratoire
-* [catalogue des informations](https://github.com/Ardwark/UNINE_Humanite_Numerique/wiki/Catalogue-des-informations)
+* [catalogue des informations](https://github.com/Ardwark/UNINE_Humanite_Numerique/wiki/1.-Catalogue-des-informations)
 * [données à disposition](https://github.com/Ardwark/UNINE_Humanite_Numerique/wiki/sources)
 
 # conception et mise en oeuvre
